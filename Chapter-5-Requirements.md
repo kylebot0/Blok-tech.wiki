@@ -8,9 +8,10 @@
 
 ## Should haves
 - The user should be able to come in contact with the other person.
+- The user should be able to set their preferences.
 
 ## Could haves
 - The user could be able to chat with the other person.
 
 ## Would haves
--
+- The application would have a membership feature.
