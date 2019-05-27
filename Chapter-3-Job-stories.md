@@ -1,6 +1,6 @@
 # Job stories
 
-**1. Wanneer ik iemand zoek, wil ik dat hij of zij gemacht wordt op mijn eigenschappen, zodat ik een iemand vindt die bij mij past.**
+**1. Wanneer ik iemand zoek, wil ik dat hij of zij gemacht wordt op wanneer ik de memory goed heb, zodat ik iemand vindt die ik zelf heb gekozen.**
 
 **2. Wanneer ik op iemand klik, wil ik dat er een foto van diegene te zien is, zodat ik zijn uiterlijk kan zien.**
 
