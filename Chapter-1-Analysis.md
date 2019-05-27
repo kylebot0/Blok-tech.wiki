@@ -26,7 +26,7 @@ For a dating app we did some research on some other dating sites. For the best o
 - Free or a membership for 20 euro
 - Reliable
 
-![](https://github.com/kylebot0/Blok-tech/blob/master/Okcupid.jpeg)
+![](https://github.com/kylebot0/Blok-tech/blob/master/Images/Okcupid.jpeg)
 
 ### In depth analysis
 
