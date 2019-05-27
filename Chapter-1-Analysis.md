@@ -35,3 +35,11 @@ For a dating app we did some research on some other dating sites. For the best o
 | +Blocks fake mails  | -Certain perks are for members only  |   | +Diverse connections  | -Only English  |
 |  +Matches profiles | -Weird questions (ex. Hair length  |   | +Matches on what your partner wants  | -Ads  |
 |   | -Matches on location  |   | +Boosts are only 2 dollars  |   |
+
+# Conclusion 
+The best dating site should include all of these features:
+1. Reliable
+2. Secure
+3. A good algorithm for matching people
+4. Interactive
+5. Could have a premium / membership feature
