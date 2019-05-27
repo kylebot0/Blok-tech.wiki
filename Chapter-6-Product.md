@@ -11,3 +11,10 @@ WinkedIn is based upon a normal dating site but with a twist. Instead of just ma
 ![](https://github.com/kylebot0/Blok-tech/blob/master/Images/Dating%20site_Tekengebied%201%20kopie%203.png)
 ![](https://github.com/kylebot0/Blok-tech/blob/master/Images/Dating%20site_Tekengebied%201%20kopie%206.png)
 
+# Wireframes V2
+![](https://github.com/kylebot0/Blok-tech/blob/master/Images/Dating%20site%20(2)_Tekengebied%201.png)
+![](https://github.com/kylebot0/Blok-tech/blob/master/Images/Dating%20site%20(2)_Tekengebied%201%20kopie.png)
+![](https://github.com/kylebot0/Blok-tech/blob/master/Images/Dating%20site%20(2)_Tekengebied%201%20kopie%202.png)
+![](https://github.com/kylebot0/Blok-tech/blob/master/Images/Dating%20site%20(2)_Tekengebied%201%20kopie%203.png)
+![](https://github.com/kylebot0/Blok-tech/blob/master/Images/Dating%20site%20(2)_Tekengebied%201%20kopie%206.png)
+
