@@ -27,3 +27,11 @@ For a dating app we did some research on some other dating sites. For the best o
 - Reliable
 
 ![](https://github.com/kylebot0/Blok-tech/blob/master/Okcupid.jpeg)
+
+### In depth analysis
+
+| Alleenstaande vaders.nl  |   |   |   |  Okcupid |
+|---|---|---|---|---|
+| +Blocks fake mails  | -Certain perks are for members only  |   | +Diverse connections  | -Only English  |
+|  +Matches profiles | -Weird questions (ex. Hair length  |   | +Matches on what your partner wants  | -Ads  |
+|   | -Matches on location  |   | +Boosts are only 2 dollars  |   |
