@@ -58,7 +58,7 @@ bio: String,
 
 img: String,
 
-prefs: Object{ pref: male || female || nopref, looking: love || friendship || nopref}
+prefs: Object{ pref: male or female}
 ```
 #### View
 The model will be passed onto the controller and the controller seeks out what data belongs in the view. The view engine is pug.
