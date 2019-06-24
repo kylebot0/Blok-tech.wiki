@@ -1,1 +1,54 @@
-Welcome to the Blok-tech wiki!
+Welcome to the FoodLove wiki!
+
+## Team members:
+Kyle Bot (just me)
+
+
+## Code of conduct
+- Separate subject from body with a blank line
+- Limit the subject line to 50 characters
+- Capitalize the subject line
+- Camelcasing is a must
+- Wrap the body at 72 characters
+- Git commits will maintain the method of Chris Bean
+- Merge requests require reviews.
+
+#### ServerSide
+We will be writing code according to the following standards:
+```
+ES6
+PUG (templating)
+MVC
+```
+#### Model
+Model represents the shape of the data. Model objects main purpose is retrieving and storing data in a database. Data will be stored in an online database on MongoDB Atlas
+
+our user model contains the following properties
+```
+_id: generated id stored as String,
+
+food: [array with 1 or multiple strings],
+
+firstName: String,
+
+lastName: String,
+
+email: String,
+
+password: String hashed with Bcrypt,
+
+gender: String,
+
+age: Number,
+
+bio: String,
+
+img: String,
+
+prefs: Object{ pref: male || female || nopref, looking: love || friendship || nopref}
+```
+#### View
+The model will be passed onto the controller and the controller seeks out what data belongs in the view. The view engine is pug.
+
+#### Controller
+The controller handles all the data passed into it and tells where the data has to go.
