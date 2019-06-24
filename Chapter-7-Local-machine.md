@@ -1,5 +1,12 @@
 # Preferences
+## Local machine
+I customized the local machine to my liking. I like a consise, simple and straight-forward terminal that just says where i am and if i have new mail. My bash profile just exports two things, my name and where i'm at.
+```
+export PS1="___________________    | \w @ "Kyle" (\u) \n| => "
+export PS2="| => "
+```
 
+![](https://github.com/kylebot0/Blok-tech/blob/development/Images/localmachine.png)
 ## Editor
 The editor i'm currently using is Visual Studio Code. It's styling template is Monokai, i'm using this styling because it's easy to recognize certain functions, scopes and variables because of the colors, besides that it's easy for the eyes and can be used all day without getting a headache (i've been there). Before i used VSCode, i used Atom. The reason i switched is because VSCode is just more powerful in executing commands and quick switching between projects.
 
