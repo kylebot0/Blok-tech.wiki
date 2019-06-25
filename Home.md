@@ -36,7 +36,7 @@ MVC
 #### Model
 Model represents the shape of the data. Model objects main purpose is retrieving and storing data in a database. Data will be stored in an online database on MongoDB Atlas
 
-our user model contains the following properties
+My user model contains the following properties
 ```
 _id: generated id stored as String,
 
@@ -54,11 +54,9 @@ gender: String,
 
 age: Number,
 
-bio: String,
+image: String,
 
-img: String,
-
-prefs: Object{ pref: male or female}
+pref: String
 ```
 #### View
 The model will be passed onto the controller and the controller seeks out what data belongs in the view. The view engine is pug.
