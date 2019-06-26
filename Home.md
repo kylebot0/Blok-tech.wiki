@@ -18,12 +18,13 @@ Kyle Bot (just me)
 
 
 ## Code of conduct
-- Separate subject from body with a blank line
 - Limit the subject line to 50 characters
 - Capitalize the subject line
-- Camelcasing is a must
+- Camelcasing a variable is a must
 - Wrap the body at 72 characters
-- Git commits will maintain the method of Chris Bean
+- Git commits require the method from Chris Bean (Add, Fix, Change)
+- Master branch is protected, must require a pull request from a different branch
+- Development branch is not protected and is used to work out features, bugs and fixes
 - Merge requests require reviews.
 
 #### ServerSide
@@ -56,7 +57,9 @@ age: Number,
 
 image: String,
 
-pref: String
+pref: String,
+
+matchId: [array with 1 or multiple Strings]
 ```
 #### View
 The model will be passed onto the controller and the controller seeks out what data belongs in the view. The view engine is pug.
