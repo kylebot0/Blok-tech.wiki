@@ -7,6 +7,10 @@ export PS2="| => "
 ```
 
 ![](https://github.com/kylebot0/Blok-tech/blob/development/Images/localmachine.png)
+
+## Github workflow
+For pushing commits i'm using the git cli, this is because it works great with VSCode. You can see whenever you changed something and if you created something. It's also a lot faster (in my opinion) than the desktop client in adding and committing. I only use the github desktop client when i need to check if everything pushed correctly to the branches, or when i'm making pull requests. Switching branches and pushing to branches is also done in VSCode. 
+
 ## Editor
 The editor i'm currently using is Visual Studio Code. It's styling template is Monokai, i'm using this styling because it's easy to recognize certain functions, scopes and variables because of the colors, besides that it's easy for the eyes and can be used all day without getting a headache (i've been there). Before i used VSCode, i used Atom. The reason i switched is because VSCode is just more powerful in executing commands and quick switching between projects.
 
