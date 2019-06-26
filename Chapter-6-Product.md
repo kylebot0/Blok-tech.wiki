@@ -1,5 +1,7 @@
-# Product WinkedIn
-WinkedIn is based upon a normal dating site but with a twist. Instead of just matching people with likes or mutual connection, i've decided to make a game out of it. The algorithm is based upon personality and interests as that is what works on the best sites i've researched in the competitive analysis. The game is based of the simple memory game, but then with profile pictures. 
+![](https://github.com/kylebot0/Blok-tech/blob/master/public/img/logo.png)
+# Product Foodlove
+Foodlove is a dating site for individuals who love food. Foodlove matches people based on their food and sexual preferences. You can change profiles, add photos, choose different types of food and above all, fun with people with the same food interests.
+
 
 # Sitemap
 ![](https://github.com/kylebot0/Blok-tech/blob/master/Images/Sitemap.png)
