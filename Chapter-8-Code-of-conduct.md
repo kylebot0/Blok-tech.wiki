@@ -8,6 +8,18 @@
 - Development branch is not protected and is used to work out features, bugs and fixes
 - Merge requests require reviews.
 
+#### Workflow branches
+The master branch is protected and nothing can be commited or pushed to it, you must work on a development branch or another feature branch. Pull requests can be made from other branches to the master.
+```
+
+   **Master**
+       | 
+       |
+    |-----|
+ Feature  Development
+
+```
+
 #### ServerSide
 We will be writing code according to the following standards:
 ```
