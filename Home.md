@@ -1,10 +1,15 @@
+![](https://github.com/kylebot0/Blok-tech/blob/master/public/img/logo.png)
+
 # Project tech
 
 The assignment is simply said, make a dating app.
 In this wiki i will be explaining my research for my dating app along with the end result.
 
+## FoodLove
+Foodlove is a dating site for individuals who love food. Foodlove matches people based on their food and sexual preferences. You can change profiles, add photos, choose different types of food and above all, fun with people with the same food interests.
+
 ## Overview
-0. Code of conduct
+0. Introduction
 1. Analysis
 2. Users
 3. Job stories
@@ -12,6 +17,7 @@ In this wiki i will be explaining my research for my dating app along with the e
 5. Requirements
 6. Product
 7. Local machine
+8. Code of conduct
 
 ## Team members:
 Kyle Bot (just me)
